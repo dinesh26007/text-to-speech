@@ -1,0 +1,28 @@
+# VoxLingua AI — Multilingual Neural Text-to-Speech Converter
+# Verified compatible versions on Python 3.11.9 (Windows x64 CPU)
+#
+# Recommended PyTorch CPU installation before remaining packages:
+#   pip install torch==2.5.1+cpu torchaudio==2.5.1+cpu --index-url https://download.pytorch.org/whl/cpu
+#   pip install --no-build-isolation docopt==0.6.2 unidic-lite==1.0.8
+#   pip install -r requirements.txt
+
+torch>=2.5.1,<2.6.0
+torchaudio>=2.5.1,<2.6.0
+coqui-tts==0.29.0
+transformers>=4.43.0,<5.0.0
+huggingface-hub>=0.25.0,<1.0.0
+cutlet>=0.5.0
+fugashi>=1.5.0
+unidic-lite>=1.0.8
+num2words>=0.5.13
+docopt>=0.6.2
+streamlit>=1.40.0
+numpy>=1.26.0
+scipy>=1.13.0
+soundfile>=0.12.1
+librosa>=0.10.2
+matplotlib>=3.9.0
+pillow>=10.0.0
+pypdf>=5.0.0
+psutil>=6.0.0
+pytest>=8.0.0

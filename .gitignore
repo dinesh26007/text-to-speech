@@ -1,0 +1,40 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite database & generated runtime audio
+database/*.db
+database/*.db-journal
+database/*.db-wal
+generated_audio/*.wav
+generated_audio/*.mp3
+uploaded_voices/*.wav
+uploaded_voices/*.mp3
+uploaded_voices/*.ogg
+uploaded_voices/*.flac
+
+# Model caches
+models_cache/
+.cache/
+*.pt
+*.pth
+*.safetensors
+*.bin
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
